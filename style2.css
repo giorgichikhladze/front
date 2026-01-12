@@ -1,0 +1,81 @@
+* {
+    box-sizing: border-box;
+}
+
+.container {
+  position: relative;
+}
+
+.top-left-abs {
+  position: absolute;
+  top: 0;
+  left: 0;
+  width: 150px;
+}
+
+body {
+background-color: #a8a7a5;
+}
+
+.navigation {
+  background: #a8a7a5;
+  padding: 15px;
+  text-align: center;
+
+}
+.hobby h2 {
+  text-align:center;
+  font-family: Arial, Helvetica, sans-serif
+}
+.hobby-section {
+  max-width: 900px;
+  margin: 60px auto;
+  padding: 0 20px;
+  text-align: center;
+}
+
+.hobby-section h1 {
+  margin-bottom: 30px;
+}
+
+.hobby-section p {
+  line-height: 1.6;
+  margin-bottom: 40px;
+}
+
+.hobby-images {
+  display: flex;
+  flex-wrap: wrap;
+  justify-content: center;
+  gap: 20px;
+}
+
+.hobby-images img {
+  width: 300px;
+  border-radius: 10px;
+  transition: transform 0.3s ease;
+}
+
+ footer {
+  background: #111;
+  color: #fff;
+  padding: 50px 0;
+  margin-top: 150px;
+  width: 100%;
+}
+
+.footer-container {
+  max-width: 1200px;
+  margin: 0 auto;
+  padding: 0 20px;
+
+  display: flex;
+  justify-content: space-between;
+  flex-wrap: wrap;
+  gap: 40px;
+}
+
+.footer-links h4,
+.footer-social h4 {
+  margin-bottom: 10px;
+}
